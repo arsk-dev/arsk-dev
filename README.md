@@ -6,5 +6,3 @@ Public Keys: https://github.com/arsk-dev.keys
 
 Interests: UI Design • Data Science • Vibe Coding  
 UI Gadgets: [FishTouch UI](https://ui.fishtouch.dev/)
-
-💼 Work: [@arskakr](https://github.com/arskakr)  
